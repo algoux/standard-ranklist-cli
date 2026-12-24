@@ -1,5 +1,11 @@
 # @algoux/standard-ranklist-cli
 
+## 0.5.0
+
+### Minor Changes
+
+- 2da85bd: Support SRK 0.4.0 duration strings, high-precision times and configurable ICPC ties in validation, diagnostics, previews and exports. Keep the previous default ranking order for SRK 0.3.x files.
+
 ## 0.4.3
 
 ### Patch Changes
