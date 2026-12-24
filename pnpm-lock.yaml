@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       '@algoux/standard-ranklist':
-        specifier: ^0.3.13
-        version: 0.3.13
+        specifier: ^0.4.0
+        version: 0.4.0
       '@algoux/standard-ranklist-convert-to':
-        specifier: ^0.2.2
-        version: 0.2.2(@algoux/standard-ranklist@0.3.13)
+        specifier: ^0.3.0
+        version: 0.3.0(@algoux/standard-ranklist@0.4.0)
       '@algoux/standard-ranklist-utils':
-        specifier: ^0.3.3
-        version: 0.3.3(@algoux/standard-ranklist@0.3.13)
+        specifier: ^0.4.0
+        version: 0.4.0(@algoux/standard-ranklist@0.4.0)
       ajv:
         specifier: ^8.20.0
         version: 8.20.0
@@ -31,14 +31,14 @@ importers:
         version: 14.0.3
     devDependencies:
       '@algoux/standard-ranklist-renderer-component-core':
-        specifier: 0.6.4
-        version: 0.6.4(@algoux/standard-ranklist@0.3.13)
+        specifier: 0.8.0
+        version: 0.8.0(@algoux/standard-ranklist@0.4.0)
       '@algoux/standard-ranklist-renderer-component-styles':
-        specifier: 0.6.2
-        version: 0.6.2
+        specifier: 0.7.1
+        version: 0.7.1
       '@algoux/standard-ranklist-renderer-component-svelte':
-        specifier: 0.6.5
-        version: 0.6.5(@algoux/standard-ranklist@0.3.13)(svelte@3.59.2)
+        specifier: 0.8.0
+        version: 0.8.0(@algoux/standard-ranklist@0.4.0)(svelte@3.59.2)
       '@changesets/cli':
         specifier: ^2.31.0
         version: 2.31.0(@types/node@22.20.0)
@@ -63,37 +63,32 @@ importers:
 
 packages:
 
-  '@algoux/standard-ranklist-convert-to@0.2.2':
-    resolution: {integrity: sha512-8moDDPxfwHFNfk+GRVlEMDY+IZnhD7Pz+hbUqlWlVKSpFrrTswRwl945iiIQDFIMweMyoK01+ZSF28z9El9HFg==}
+  '@algoux/standard-ranklist-convert-to@0.3.0':
+    resolution: {integrity: sha512-k9nghwvkErRLp/RqIR0Zd3hTJlri4U7TnXkDlzAtgRh/Q2XQd91T5K1IUJGuGvoFwKI9+OKevZy9BCdz0n+a9A==}
     peerDependencies:
-      '@algoux/standard-ranklist': '*'
+      '@algoux/standard-ranklist': ^0.4.0
 
-  '@algoux/standard-ranklist-renderer-component-core@0.6.4':
-    resolution: {integrity: sha512-ziV1SasbonG27hozBVsYRLKC7OkhVT14dQZ2ARg2xMwE04ygBptvfIP8W5uNPl62pzio6a8oe+owX7YqXkW8UA==}
+  '@algoux/standard-ranklist-renderer-component-core@0.8.0':
+    resolution: {integrity: sha512-2QMHq+CftRbGJo6ZkUO98QwuIY9WKQN07WeLKsMmpYpFrI28j8/q1C3a0kfpZVNCRuFlYh7SsC5Xc1Gnh0nFzw==}
     peerDependencies:
-      '@algoux/standard-ranklist': '*'
+      '@algoux/standard-ranklist': ^0.4.0
 
-  '@algoux/standard-ranklist-renderer-component-styles@0.6.2':
-    resolution: {integrity: sha512-Ue0Br/DBvrIMnVt9WDpn415tlgZuW7jStMaDeLLZxPaNJMsFqmczv0toNLyIu8iEXjP9fek+bmZiSXmeueXi3Q==}
+  '@algoux/standard-ranklist-renderer-component-styles@0.7.1':
+    resolution: {integrity: sha512-18YrTRBOFK1bpxfI/hDJ35NNtIwVYR0OTIU/9yFhkMROpLKwguehivGFNQe1XccDX8k7cASQoXZLKHJPRDgXLg==}
 
-  '@algoux/standard-ranklist-renderer-component-svelte@0.6.5':
-    resolution: {integrity: sha512-jXTGkuRXKZKVDM5BgCeNoeWrJhNXZtVENoJvgTLd5gBzfcDrCn4uZee/Pzk0dHFF6PcbV/JnqpYqLS0t1HF7MA==}
+  '@algoux/standard-ranklist-renderer-component-svelte@0.8.0':
+    resolution: {integrity: sha512-3Pf3cE0sFjwZns/MkwjVgQjA+R1gM2qkQKGlR9gSqp34yn8oQADDn2/HozI3bXcheID+lcW31jqjd4VaJH/r2w==}
     peerDependencies:
-      '@algoux/standard-ranklist': '*'
+      '@algoux/standard-ranklist': ^0.4.0
       svelte: '>=3.44.0'
 
-  '@algoux/standard-ranklist-utils@0.2.13':
-    resolution: {integrity: sha512-kYwO0+XyQg0LnU2X3Zuk9w2g+WK8C5JUlenj1pc5oQ9nPJM8B7uHjo05EuoxTuPcj9rwbHTIzci3YP4XGnLGLw==}
+  '@algoux/standard-ranklist-utils@0.4.0':
+    resolution: {integrity: sha512-XB6aFjQVWcyj+LiqmsXEpGfPlslZVVevYj1g93IB4htzJc1ymwUq+RfNrk6ziApDIsofLtt/pFeoXx/J90ca/w==}
     peerDependencies:
-      '@algoux/standard-ranklist': '*'
+      '@algoux/standard-ranklist': ^0.4.0
 
-  '@algoux/standard-ranklist-utils@0.3.3':
-    resolution: {integrity: sha512-xKZRvBBoLD9yfIlaEaSFbaKA5+/pghQB9J7yY7UlP0iU4WW6SIHP6A5OCuFWmESY582hbK9NJPz/14Wo1xuRqg==}
-    peerDependencies:
-      '@algoux/standard-ranklist': '*'
-
-  '@algoux/standard-ranklist@0.3.13':
-    resolution: {integrity: sha512-kwviR/kDwd/sSEQPQEyG6M3YDqyKnfeF4qPvQN+lkqggJaVjFD6NyJmwk8oByXnbAlAV+ljwAmhsXGF479fAgw==}
+  '@algoux/standard-ranklist@0.4.0':
+    resolution: {integrity: sha512-bWs+7Ay7446aAT4p5iZtMSz4tX8viWqzkC8sskFYvaPqsiEJy+Mqex15HM0yvwQoNLuvyeWKebygaXdZkqFmWA==}
 
   '@babel/runtime@7.29.7':
     resolution: {integrity: sha512-Nq8OhGWiZIZGV6hLHoyAKLLcJihP/xFeBMGJoUrxTX2psI8dCifzLhZISFb+VWS3wFMRDmCGw5R+dOySCqPLhw==}
@@ -399,9 +394,6 @@ packages:
   array-union@2.1.0:
     resolution: {integrity: sha512-HGyxoOTYUyCM6stUe6EJgnd4EoewAI7zMdfqO+kGjnlZmBDz/cR5pf8r/cR4Wq60sL/p0IkcjUEEPwS3GFrIyw==}
     engines: {node: '>=8'}
-
-  bcp-47-match@2.0.3:
-    resolution: {integrity: sha512-JtTezzbAibu8G0R9op9zb3vcWZd9JF6M0xOYGPn0fNCd7wOpRB1mU2mH9T8gaBGbAAyIIVgB2G7xG0GP98zMAQ==}
 
   better-path-resolve@1.0.0:
     resolution: {integrity: sha512-pbnl5XzGBdrFU/wT4jqmJVPn2B6UHPBOhzMQkY/SPUPB6QtUXtmBHBIwCbXJol93mOpGMnQyP/+BB19q04xj7g==}
@@ -1004,48 +996,38 @@ packages:
 
 snapshots:
 
-  '@algoux/standard-ranklist-convert-to@0.2.2(@algoux/standard-ranklist@0.3.13)':
+  '@algoux/standard-ranklist-convert-to@0.3.0(@algoux/standard-ranklist@0.4.0)':
     dependencies:
-      '@algoux/standard-ranklist': 0.3.13
-      '@algoux/standard-ranklist-utils': 0.2.13(@algoux/standard-ranklist@0.3.13)
+      '@algoux/standard-ranklist': 0.4.0
+      '@algoux/standard-ranklist-utils': 0.4.0(@algoux/standard-ranklist@0.4.0)
       xlsx: 0.18.5
 
-  '@algoux/standard-ranklist-renderer-component-core@0.6.4(@algoux/standard-ranklist@0.3.13)':
+  '@algoux/standard-ranklist-renderer-component-core@0.8.0(@algoux/standard-ranklist@0.4.0)':
     dependencies:
-      '@algoux/standard-ranklist': 0.3.13
-      '@algoux/standard-ranklist-utils': 0.3.3(@algoux/standard-ranklist@0.3.13)
+      '@algoux/standard-ranklist': 0.4.0
+      '@algoux/standard-ranklist-utils': 0.4.0(@algoux/standard-ranklist@0.4.0)
       color: 4.2.3
       semver: 7.8.5
 
-  '@algoux/standard-ranklist-renderer-component-styles@0.6.2': {}
+  '@algoux/standard-ranklist-renderer-component-styles@0.7.1': {}
 
-  '@algoux/standard-ranklist-renderer-component-svelte@0.6.5(@algoux/standard-ranklist@0.3.13)(svelte@3.59.2)':
+  '@algoux/standard-ranklist-renderer-component-svelte@0.8.0(@algoux/standard-ranklist@0.4.0)(svelte@3.59.2)':
     dependencies:
-      '@algoux/standard-ranklist': 0.3.13
-      '@algoux/standard-ranklist-renderer-component-core': 0.6.4(@algoux/standard-ranklist@0.3.13)
-      '@algoux/standard-ranklist-renderer-component-styles': 0.6.2
-      '@algoux/standard-ranklist-utils': 0.3.3(@algoux/standard-ranklist@0.3.13)
+      '@algoux/standard-ranklist': 0.4.0
+      '@algoux/standard-ranklist-renderer-component-core': 0.8.0(@algoux/standard-ranklist@0.4.0)
+      '@algoux/standard-ranklist-renderer-component-styles': 0.7.1
+      '@algoux/standard-ranklist-utils': 0.4.0(@algoux/standard-ranklist@0.4.0)
       svelte: 3.59.2
 
-  '@algoux/standard-ranklist-utils@0.2.13(@algoux/standard-ranklist@0.3.13)':
+  '@algoux/standard-ranklist-utils@0.4.0(@algoux/standard-ranklist@0.4.0)':
     dependencies:
-      '@algoux/standard-ranklist': 0.3.13
+      '@algoux/standard-ranklist': 0.4.0
       '@types/semver': 7.7.1
-      bcp-47-match: 2.0.3
       bignumber.js: 9.3.1
       semver: 7.8.5
       textcolor: 1.0.2
 
-  '@algoux/standard-ranklist-utils@0.3.3(@algoux/standard-ranklist@0.3.13)':
-    dependencies:
-      '@algoux/standard-ranklist': 0.3.13
-      '@types/semver': 7.7.1
-      bcp-47-match: 2.0.3
-      bignumber.js: 9.3.1
-      semver: 7.8.5
-      textcolor: 1.0.2
-
-  '@algoux/standard-ranklist@0.3.13': {}
+  '@algoux/standard-ranklist@0.4.0': {}
 
   '@babel/runtime@7.29.7': {}
 
@@ -1358,8 +1340,6 @@ snapshots:
   argparse@2.0.1: {}
 
   array-union@2.1.0: {}
-
-  bcp-47-match@2.0.3: {}
 
   better-path-resolve@1.0.0:
     dependencies:

@@ -13,6 +13,8 @@ npm i -g @algoux/standard-ranklist-cli
 
 Node.js `>=22` is required.
 
+The CLI supports SRK 0.3.x and 0.4.x data.
+
 ## Global Commands
 
 ```shell

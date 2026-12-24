@@ -439,6 +439,18 @@ describe('srk command', () => {
     }
   });
 
+  test('truncates sub-millisecond durations before adding them to the contest start', () => {
+    const startAt = '2026-01-01T00:00:00';
+    for (const duration of ['1:59:59.999999999', [7199999999999, 'ns']] as const) {
+      assert.match(
+        formatContestTime({ startAt, duration: typeof duration === 'string' ? duration : [...duration] }),
+        / ~ 2026-01-01 01:59:59 /,
+      );
+    }
+    assert.match(formatContestTime({ startAt, duration: '-0:00:00.000000001' }), / ~ 2025-12-31 23:59:59 /);
+    assert.match(formatContestTime({ startAt, duration: '2:00:00' }), / ~ 2026-01-01 02:00:00 /);
+  });
+
   test('formats default preview host as exposed local and network URLs', () => {
     assert.deepEqual(
       formatPreviewServerUrls(undefined, 3003, {
@@ -700,6 +712,38 @@ describe('srk command', () => {
     assert.equal(result.code, 0, result.stderr);
     assert.equal(result.stdout, `SRK validation OK: ${fixturePath}\n`);
     assert.equal(result.stderr, '');
+  });
+
+  test('validates mixed 0.4.0 durations and flat ICPC criteria', async () => {
+    await withTempDir(async (dir) => {
+      const path = await copyFixture('conflict.srk.json', dir);
+      const data = JSON.parse(await readFile(path, 'utf8'));
+      data.version = '0.4.0';
+      data.contest.duration = '5:00:00';
+      data.contest.frozenDuration = [60, 'm'];
+      data.rows[0].score.time = '0:10:00.000000001';
+      data.rows[0].statuses[0].time = [600000001, 'us'];
+      data.rows[0].statuses[0].solutions[0].time = [600000000001, 'ns'];
+      data.sorter.config.sortCriteria = ['scoreValue.desc', 'scoreTime.asc', 'lastAccepted.asc'];
+      await writeFile(path, JSON.stringify(data));
+      const ok = await runCli(['validate', path]);
+      assert.equal(ok.code, 0, ok.stderr);
+
+      const output = join(dir, 'mixed.dat');
+      const converted = await runCli(['convert', 'gym', path, '-o', output]);
+      assert.equal(converted.code, 0, converted.stderr);
+      const dat = await readFile(output, 'utf8');
+      assert.match(dat, /^@contlen 300$/m);
+      assert.match(dat, /^@s 1,A,1,600,OK$/m);
+
+      data.contest.duration = '0:60:00';
+      data.sorter.config.sortCriteria = [['lastAccepted.asc']];
+      await writeFile(path, JSON.stringify(data));
+      const bad = await runCli(['validate', path]);
+      assert.notEqual(bad.code, 0);
+      assert.match(bad.stderr, /\/contest\/duration/);
+      assert.match(bad.stderr, /\/sorter\/config\/sortCriteria/);
+    });
   });
 
   test('allows unknown extension fields while validating known field shapes', async () => {

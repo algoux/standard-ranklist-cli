@@ -44,7 +44,8 @@ try {
   );
   assert.doesNotMatch(previewTemplate, /\.\$\.root/);
   assert.doesNotMatch(previewTemplate, /\.\$\.callbacks/);
-  assert.match(previewTemplate, /root:\w+\.target\|\|\(\w+\?\w+\.\$\$\.root:document\)/);
+  // A second Svelte runtime breaks component lifecycle and event dispatch.
+  assert.equal((previewTemplate.match(/Function called outside component initialization/g) ?? []).length, 1);
   assert.doesNotMatch(
     previewTemplate,
     /\.satisfies\(/,
@@ -129,6 +130,8 @@ function assertZipFile(path) {
 }
 
 function runPnpm(args, options) {
+  // Keep pnpm's install progress out of the CLI stdout assertions.
+  if (args[0] === 'exec') args = ['--silent', ...args];
   const npmExecPath = process.env.npm_execpath;
   if (npmExecPath && /\.[cm]?js$/iu.test(npmExecPath)) {
     return execFileSync(process.execPath, [npmExecPath, ...args], options);

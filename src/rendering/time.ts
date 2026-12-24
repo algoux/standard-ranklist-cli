@@ -16,7 +16,9 @@ export function formatContestTime(contest: RanklistContestTime): string {
   let endText = '';
   if (contest.duration) {
     try {
-      const end = new Date(start.getTime() + formatTimeDuration(contest.duration, 'ms'));
+      // Adding fractional milliseconds to an epoch timestamp can round up to the next second.
+      const durationMs = Math.floor(formatTimeDuration(contest.duration, 'ms'));
+      const end = new Date(start.getTime() + durationMs);
       endText = ` ~ ${formatDateTime(end)}`;
     } catch {
       endText = '';
