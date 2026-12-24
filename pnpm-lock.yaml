@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       '@algoux/standard-ranklist':
-        specifier: ^0.4.0
-        version: 0.4.0
+        specifier: ^0.4.1
+        version: 0.4.1
       '@algoux/standard-ranklist-convert-to':
         specifier: ^0.3.0
-        version: 0.3.0(@algoux/standard-ranklist@0.4.0)
+        version: 0.3.0(@algoux/standard-ranklist@0.4.1)
       '@algoux/standard-ranklist-utils':
-        specifier: ^0.4.0
-        version: 0.4.0(@algoux/standard-ranklist@0.4.0)
+        specifier: ^0.4.1
+        version: 0.4.1(@algoux/standard-ranklist@0.4.1)
       ajv:
         specifier: ^8.20.0
         version: 8.20.0
@@ -31,14 +31,14 @@ importers:
         version: 14.0.3
     devDependencies:
       '@algoux/standard-ranklist-renderer-component-core':
-        specifier: 0.8.0
-        version: 0.8.0(@algoux/standard-ranklist@0.4.0)
+        specifier: 0.8.1
+        version: 0.8.1(@algoux/standard-ranklist@0.4.1)
       '@algoux/standard-ranklist-renderer-component-styles':
         specifier: 0.7.1
         version: 0.7.1
       '@algoux/standard-ranklist-renderer-component-svelte':
-        specifier: 0.8.0
-        version: 0.8.0(@algoux/standard-ranklist@0.4.0)(svelte@3.59.2)
+        specifier: 0.8.1
+        version: 0.8.1(@algoux/standard-ranklist@0.4.1)(svelte@3.59.2)
       '@changesets/cli':
         specifier: ^2.31.0
         version: 2.31.0(@types/node@22.20.0)
@@ -68,27 +68,27 @@ packages:
     peerDependencies:
       '@algoux/standard-ranklist': ^0.4.0
 
-  '@algoux/standard-ranklist-renderer-component-core@0.8.0':
-    resolution: {integrity: sha512-2QMHq+CftRbGJo6ZkUO98QwuIY9WKQN07WeLKsMmpYpFrI28j8/q1C3a0kfpZVNCRuFlYh7SsC5Xc1Gnh0nFzw==}
+  '@algoux/standard-ranklist-renderer-component-core@0.8.1':
+    resolution: {integrity: sha512-3Gvlh7XwXQHzY12Tqx3HmN/psAUahsTIFV/4JYea52z15kHCqysx7eaMePfzjQZwf1Rvguo+ZXeshIEGQN86cg==}
     peerDependencies:
-      '@algoux/standard-ranklist': ^0.4.0
+      '@algoux/standard-ranklist': ^0.4.1
 
   '@algoux/standard-ranklist-renderer-component-styles@0.7.1':
     resolution: {integrity: sha512-18YrTRBOFK1bpxfI/hDJ35NNtIwVYR0OTIU/9yFhkMROpLKwguehivGFNQe1XccDX8k7cASQoXZLKHJPRDgXLg==}
 
-  '@algoux/standard-ranklist-renderer-component-svelte@0.8.0':
-    resolution: {integrity: sha512-3Pf3cE0sFjwZns/MkwjVgQjA+R1gM2qkQKGlR9gSqp34yn8oQADDn2/HozI3bXcheID+lcW31jqjd4VaJH/r2w==}
+  '@algoux/standard-ranklist-renderer-component-svelte@0.8.1':
+    resolution: {integrity: sha512-Rzkl8tfcG1gi/nQeaFdciRw9MiTWvrkzayd+2tvo36EwntPnGVqxhpedHiC/kErLDNPXavWc+a7qP8i2bb+2TA==}
     peerDependencies:
-      '@algoux/standard-ranklist': ^0.4.0
+      '@algoux/standard-ranklist': ^0.4.1
       svelte: '>=3.44.0'
 
-  '@algoux/standard-ranklist-utils@0.4.0':
-    resolution: {integrity: sha512-XB6aFjQVWcyj+LiqmsXEpGfPlslZVVevYj1g93IB4htzJc1ymwUq+RfNrk6ziApDIsofLtt/pFeoXx/J90ca/w==}
+  '@algoux/standard-ranklist-utils@0.4.1':
+    resolution: {integrity: sha512-7130Y2ooUY14P85KG5jv57vGkB7OjtkV11dsmgE0tAGFNFRgfZw0bZXCNC19VibCDq0pCEkx+4R4OU273fNWvg==}
     peerDependencies:
-      '@algoux/standard-ranklist': ^0.4.0
+      '@algoux/standard-ranklist': ^0.4.1
 
-  '@algoux/standard-ranklist@0.4.0':
-    resolution: {integrity: sha512-bWs+7Ay7446aAT4p5iZtMSz4tX8viWqzkC8sskFYvaPqsiEJy+Mqex15HM0yvwQoNLuvyeWKebygaXdZkqFmWA==}
+  '@algoux/standard-ranklist@0.4.1':
+    resolution: {integrity: sha512-YtYApHkVPNB25oOSTDhrV71rVi0CW8sPDchEYQXsrZk3UL/niWP/QfnzmFuDRxuMJ4e2UH7qDy713sJlbIlySw==}
 
   '@babel/runtime@7.29.7':
     resolution: {integrity: sha512-Nq8OhGWiZIZGV6hLHoyAKLLcJihP/xFeBMGJoUrxTX2psI8dCifzLhZISFb+VWS3wFMRDmCGw5R+dOySCqPLhw==}
@@ -996,38 +996,38 @@ packages:
 
 snapshots:
 
-  '@algoux/standard-ranklist-convert-to@0.3.0(@algoux/standard-ranklist@0.4.0)':
+  '@algoux/standard-ranklist-convert-to@0.3.0(@algoux/standard-ranklist@0.4.1)':
     dependencies:
-      '@algoux/standard-ranklist': 0.4.0
-      '@algoux/standard-ranklist-utils': 0.4.0(@algoux/standard-ranklist@0.4.0)
+      '@algoux/standard-ranklist': 0.4.1
+      '@algoux/standard-ranklist-utils': 0.4.1(@algoux/standard-ranklist@0.4.1)
       xlsx: 0.18.5
 
-  '@algoux/standard-ranklist-renderer-component-core@0.8.0(@algoux/standard-ranklist@0.4.0)':
+  '@algoux/standard-ranklist-renderer-component-core@0.8.1(@algoux/standard-ranklist@0.4.1)':
     dependencies:
-      '@algoux/standard-ranklist': 0.4.0
-      '@algoux/standard-ranklist-utils': 0.4.0(@algoux/standard-ranklist@0.4.0)
+      '@algoux/standard-ranklist': 0.4.1
+      '@algoux/standard-ranklist-utils': 0.4.1(@algoux/standard-ranklist@0.4.1)
       color: 4.2.3
       semver: 7.8.5
 
   '@algoux/standard-ranklist-renderer-component-styles@0.7.1': {}
 
-  '@algoux/standard-ranklist-renderer-component-svelte@0.8.0(@algoux/standard-ranklist@0.4.0)(svelte@3.59.2)':
+  '@algoux/standard-ranklist-renderer-component-svelte@0.8.1(@algoux/standard-ranklist@0.4.1)(svelte@3.59.2)':
     dependencies:
-      '@algoux/standard-ranklist': 0.4.0
-      '@algoux/standard-ranklist-renderer-component-core': 0.8.0(@algoux/standard-ranklist@0.4.0)
+      '@algoux/standard-ranklist': 0.4.1
+      '@algoux/standard-ranklist-renderer-component-core': 0.8.1(@algoux/standard-ranklist@0.4.1)
       '@algoux/standard-ranklist-renderer-component-styles': 0.7.1
-      '@algoux/standard-ranklist-utils': 0.4.0(@algoux/standard-ranklist@0.4.0)
+      '@algoux/standard-ranklist-utils': 0.4.1(@algoux/standard-ranklist@0.4.1)
       svelte: 3.59.2
 
-  '@algoux/standard-ranklist-utils@0.4.0(@algoux/standard-ranklist@0.4.0)':
+  '@algoux/standard-ranklist-utils@0.4.1(@algoux/standard-ranklist@0.4.1)':
     dependencies:
-      '@algoux/standard-ranklist': 0.4.0
+      '@algoux/standard-ranklist': 0.4.1
       '@types/semver': 7.7.1
       bignumber.js: 9.3.1
       semver: 7.8.5
       textcolor: 1.0.2
 
-  '@algoux/standard-ranklist@0.4.0': {}
+  '@algoux/standard-ranklist@0.4.1': {}
 
   '@babel/runtime@7.29.7': {}
 

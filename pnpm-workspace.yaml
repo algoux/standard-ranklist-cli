@@ -6,11 +6,11 @@ allowBuilds:
 
 minimumReleaseAgeExclude:
   - '@algoux/standard-ranklist-convert-to@0.3.0'
-  - '@algoux/standard-ranklist@0.4.0'
-  - '@algoux/standard-ranklist-utils@0.4.0'
-  - '@algoux/standard-ranklist-renderer-component-core@0.8.0'
+  - '@algoux/standard-ranklist@0.4.1'
+  - '@algoux/standard-ranklist-utils@0.4.0 || 0.4.1'
+  - '@algoux/standard-ranklist-renderer-component-core@0.8.0 || 0.8.1'
   - '@algoux/standard-ranklist-renderer-component-styles@0.7.1'
-  - '@algoux/standard-ranklist-renderer-component-svelte@0.8.0'
+  - '@algoux/standard-ranklist-renderer-component-svelte@0.8.0 || 0.8.1'
 
 onlyBuiltDependencies:
   - esbuild

@@ -746,6 +746,23 @@ describe('srk command', () => {
     });
   });
 
+  test('validates SRK 0.4.1 score criteria without allowing ICPC-only keys', async () => {
+    await withTempDir(async (dir) => {
+      const path = await copyFixture('conflict.srk.json', dir);
+      const data = JSON.parse(await readFile(path, 'utf8'));
+      data.version = '0.4.1';
+      data.sorter = { algorithm: 'score', config: { sortCriteria: ['scoreValue.desc', 'scoreTime.asc'] } };
+      await writeFile(path, JSON.stringify(data));
+      const ok = await runCli(['validate', path]);
+      assert.equal(ok.code, 0, ok.stderr);
+      data.sorter.config.sortCriteria.push('lastAccepted.asc');
+      await writeFile(path, JSON.stringify(data));
+      const bad = await runCli(['validate', path]);
+      assert.notEqual(bad.code, 0);
+      assert.match(bad.stderr, /\/sorter\/config\/sortCriteria/);
+    });
+  });
+
   test('allows unknown extension fields while validating known field shapes', async () => {
     await withTempDir(async (dir) => {
       const ranklistPath = await copyFixture('conflict.srk.json', dir);
