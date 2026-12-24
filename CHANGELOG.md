@@ -1,5 +1,11 @@
 # @algoux/standard-ranklist-cli
 
+## 0.5.1
+
+### Patch Changes
+
+- df05a9e: Support SRK 0.4.1 score ranking criteria in validation, exports and the embedded HTML preview.
+
 ## 0.5.0
 
 ### Minor Changes
